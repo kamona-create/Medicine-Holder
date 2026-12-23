@@ -1,2 +1,2 @@
-##The Medicine Holder
+## The Medicine 
 So firstly, this project, it's not very well done, because it's my second time trying developing CAD projects or printables. So my grandma  is taking a lot of pills, so I thought that this box will help her. It contains some cartridges for my grandma pills and lifters, so she could lift the cartridge and take the pill, and also  some emojis, some silly drawn emojis, but they are okay. And that's it, of course. It's an open source. Anyone can draw better than me, can edit on this project. And also I wish it get approved because it's my... I didn't try a cat project, and I think if it get approved, it will be good. And the link to play will be just the file viewer; you can view the file there on in my REPO.
